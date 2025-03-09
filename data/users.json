@@ -1,0 +1,34 @@
+[
+  {
+    "id": "1741290907517",
+    "name": "Мадияр",
+    "email": "madiarmadeniet9998@gmail.com",
+    "password": "madiyar130905",
+    "phone": "+7 771 366 2015",
+    "company": "",
+    "createdAt": "2025-03-06T19:55:07.517Z",
+    "settings": {
+      "emailNotifications": true,
+      "projectUpdates": true,
+      "marketingEmails": false,
+      "language": "ru",
+      "timezone": "Asia/Almaty"
+    }
+  },
+  {
+    "id": "1741290956680",
+    "name": "Мадияр ",
+    "email": "madiarmadeniet98@gmail.com",
+    "password": "madiyar130905",
+    "phone": "+7 771 366 2015",
+    "company": "",
+    "createdAt": "2025-03-06T19:55:56.680Z",
+    "settings": {
+      "emailNotifications": true,
+      "projectUpdates": true,
+      "marketingEmails": false,
+      "language": "ru",
+      "timezone": "Asia/Almaty"
+    }
+  }
+]
